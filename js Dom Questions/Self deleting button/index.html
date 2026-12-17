@@ -6,6 +6,12 @@
     <title>Document</title>
 </head>
 <body>
-    
+   <button id="click">Remove button</button>
+<script>
+    var button=document.getElementById("click");
+    button.addEventListener("click",function() {
+        button.remove();
+    })
+</script> 
 </body>
 </html>
