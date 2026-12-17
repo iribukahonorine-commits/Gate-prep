@@ -37,4 +37,5 @@ function updateQuantity(productName,soldQuantity) {
 }
 console.log(updateQuantity("Sugar",2))
 
+    //QUESTION 4
     
