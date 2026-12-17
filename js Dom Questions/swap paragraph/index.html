@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="par1">I am honorine</p>
+    <p id="par2">I love coding</p>
+    <button id="click">swap</button>
+    <script>
+      var paragraph1=document.getElementById("par1");
+
+      var paragraph2=document.getElementById("par2");
+
+      var button=document.getElementById("click");
+
+      button.addEventListener("click",function () {
+        var oldText=paragraph1.textContent;
+
+        paragraph1.textContent=paragraph2.textContent;
+        
+        paragraph2.textContent=oldText;
+      })
+
+    </script>
+</body>
+</html>
