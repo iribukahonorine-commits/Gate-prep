@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vegetables</title>
+</head>
+<body>
+    <ul id="lists">
+        <li>carrots</li>
+        <li>green vegetables</li>
+        <li>cabbages</li>
+        <li>peas beans</li>
+
+        
+    </ul>
+    
+    <script>
+        var list=document.getElementById("lists");
+        
+        list.addEventListener("mouseover",function() {
+            list.style.backgroundColor="yellow";
+            
+        })
+        list.addEventListener("mouseout",function () {
+            list.style.backgroundColor="white";
+
+            
+        })
+
+    </script>
+</body>
+</html>
