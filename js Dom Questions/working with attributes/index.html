@@ -8,12 +8,15 @@
 <body>
     <p id="par1">hello world !</p>
     <img id="photo" src="flower.jpg" alt="Beautiful flower">
+    <button id="button" disabled>click here</button>
     <script>
        var paragraph=document.getElementById("par1");
 
        paragraph.setAttribute("class","welcome");
 
        var image= document.getElementById("photo");
+       var button =document.getElementById("button");
+       button.removeAttribute("disabled");
 
       console.log(image.getAttribute("src"));
        console.log(image.getAttribute("alt"));
