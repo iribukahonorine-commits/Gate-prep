@@ -7,19 +7,31 @@
 </head>
 <body>
     <p id="par1">hello world !</p>
+
     <img id="photo" src="flower.jpg" alt="Beautiful flower">
+
     <button id="button" disabled>click here</button>
+    <input id="email" type="email" required>
     <script>
        var paragraph=document.getElementById("par1");
 
        paragraph.setAttribute("class","welcome");
 
        var image= document.getElementById("photo");
+
        var button =document.getElementById("button");
+
+       var input=document.getElementById("email");
+
        button.removeAttribute("disabled");
 
       console.log(image.getAttribute("src"));
+
        console.log(image.getAttribute("alt"));
+
+       console.log(input.hasAttribute("required"));
+       console.log(input.hasAttribute("disabled"));
+
        
     </script>
     
