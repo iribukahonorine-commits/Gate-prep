@@ -7,9 +7,16 @@
 </head>
 <body>
     <p id="par1">hello world !</p>
+    <img id="photo" src="flower.jpg" alt="Beautiful flower">
     <script>
        var paragraph=document.getElementById("par1");
+
        paragraph.setAttribute("class","welcome");
+
+       var image= document.getElementById("photo");
+
+      console.log(image.getAttribute("src"));
+       console.log(image.getAttribute("alt"));
        
     </script>
     
